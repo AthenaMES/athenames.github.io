@@ -3,9 +3,8 @@ title: "Measuring vendor lead time and on-time delivery"
 description: "How to measure vendor lead time and on-time delivery for job work: agree one due date per lot, record send and receive dates, and review each vendor monthly."
 date: 2026-11-29
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-11-29
 email_thread: "1a21feac17c263f1"
 last_reply_id: "1a21feac17c263f1"
 ---
