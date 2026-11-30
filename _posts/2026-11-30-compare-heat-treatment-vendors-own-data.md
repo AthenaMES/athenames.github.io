@@ -3,9 +3,8 @@ title: "Comparing two heat treatment vendors with your own data"
 description: "How to compare two heat treatment vendors with your own data: lead time, on-time delivery, hardness results and rejections, measured fairly on similar lots."
 date: 2026-11-30
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-11-30
 email_thread: "1a22511085b92950"
 last_reply_id: "1a22511085b92950"
 ---

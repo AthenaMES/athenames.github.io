@@ -34,7 +34,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-11-29: Comparing two heat treatment vendors with your own data
 
 ## OEE, quality and tools
-- [ ] OEE from operator entries: a practical guide without sensors
+- [x] drafted 2026-11-30: OEE from operator entries: a practical guide without sensors
 - [ ] The six big losses on a machine shop floor, with examples
 - [ ] Stage-wise quality checks: catching rejections early
 - [ ] Tool life tracking for small machine shops
