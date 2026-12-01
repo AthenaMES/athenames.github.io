@@ -3,9 +3,8 @@ title: "OEE from operator entries: a practical guide without sensors"
 description: "How to calculate OEE from operator entries without sensors: what operators record, the three simple formulas, a worked shift example and mistakes to avoid."
 date: 2026-12-01
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-01
 email_thread: "1a22a381fba070c1"
 last_reply_id: "1a22a381fba070c1"
 ---
