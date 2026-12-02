@@ -3,9 +3,8 @@ title: "The six big losses on a machine shop floor, with examples"
 description: "The six big losses on a machine shop floor, with examples: breakdowns, setups, small stops, slow cycles and rejections, and how to record them without sensors."
 date: 2026-12-02
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-02
 email_thread: "1a22f5e3a8ad7bc9"
 last_reply_id: "1a22f5e3a8ad7bc9"
 ---
