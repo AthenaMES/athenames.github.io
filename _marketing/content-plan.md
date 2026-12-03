@@ -37,7 +37,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-11-30: OEE from operator entries: a practical guide without sensors
 - [x] drafted 2026-12-01: The six big losses on a machine shop floor, with examples
 - [x] drafted 2026-12-02: Stage-wise quality checks: catching rejections early
-- [ ] Tool life tracking for small machine shops
+- [x] drafted 2026-12-03: Tool life tracking for small machine shops: a simple method
 
 ## Dispatch
 - [ ] Why dispatch dates slip, and how to see it a week earlier

@@ -3,9 +3,8 @@ title: "Stage-wise quality checks: catching rejections early"
 description: "Stage-wise quality checks in plain steps: what to inspect after each stage, first-piece and patrol checks, and how to record rejections before they travel."
 date: 2026-12-03
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-03
 email_thread: "1a23484e5ea77e62"
 last_reply_id: "1a23484e5ea77e62"
 ---
