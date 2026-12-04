@@ -40,7 +40,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-03: Tool life tracking for small machine shops: a simple method
 
 ## Dispatch
-- [ ] Why dispatch dates slip, and how to see it a week earlier
+- [x] drafted 2026-12-04: Why dispatch dates slip, and how to see it a week earlier
 - [ ] Linking sales order, work order and job card in one view
 
 ## Running the plant
