@@ -3,9 +3,8 @@ title: "Tool life tracking for small machine shops: a simple method"
 description: "Tool life tracking for small machine shops: set a life per tool in pieces, record issue, change and return at the machine, and review edges that fail early."
 date: 2026-12-04
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-04
 email_thread: "1a239aaf40989bec"
 last_reply_id: "1a239aaf40989bec"
 ---
