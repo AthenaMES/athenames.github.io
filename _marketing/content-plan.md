@@ -41,7 +41,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 
 ## Dispatch
 - [x] drafted 2026-12-04: Why dispatch dates slip, and how to see it a week earlier
-- [ ] Linking sales order, work order and job card in one view
+- [x] drafted 2026-12-05: Linking sales order, work order and job card in one view
 
 ## Running the plant
 - [ ] ERP vs MES: what each one should do in a factory

@@ -3,9 +3,8 @@ title: "Why dispatch dates slip, and how to see it a week earlier"
 description: "Why dispatch dates slip in machine shops, and a simple weekly method to spot a late order a week early, using stage due dates and the job card's real position."
 date: 2026-12-05
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-05
 email_thread: "1a23ed0d39f001ec"
 last_reply_id: "1a23ed0d39f001ec"
 ---
