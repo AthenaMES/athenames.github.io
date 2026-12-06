@@ -44,7 +44,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-05: Linking sales order, work order and job card in one view
 
 ## Running the plant
-- [ ] ERP vs MES: what each one should do in a factory
+- [x] drafted 2026-12-06: ERP vs MES: what each one should do in a factory
 - [ ] Escalation matrix: making sure delays reach the right person
 - [ ] Daily production review meetings that take 15 minutes
 - [ ] Building your own production reports without waiting for IT

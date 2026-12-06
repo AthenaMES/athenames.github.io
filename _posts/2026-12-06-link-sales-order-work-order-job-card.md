@@ -3,9 +3,8 @@ title: "Linking sales order, work order and job card in one view"
 description: "How to link sales order, work order and job card in one view, so anyone can trace an order to the shop floor and see its real stage, quantity and dispatch risk."
 date: 2026-12-06
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-06
 email_thread: "1a243f723e677f9e"
 last_reply_id: "1a243f723e677f9e"
 ---
