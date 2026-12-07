@@ -3,9 +3,8 @@ title: "ERP vs MES: what each one should do in a factory"
 description: "ERP vs MES in plain words: what the ERP should hold, what the MES should record on the shop floor, and a simple five-step way to split the work between them."
 date: 2026-12-07
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-07
 email_thread: "1a2491dc83b0063c"
 last_reply_id: "1a2491dc83b0063c"
 ---
