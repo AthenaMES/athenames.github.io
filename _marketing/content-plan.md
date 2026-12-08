@@ -46,7 +46,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 ## Running the plant
 - [x] drafted 2026-12-06: ERP vs MES: what each one should do in a factory
 - [x] drafted 2026-12-07: Escalation matrix: making sure delays reach the right person
-- [ ] Daily production review meetings that take 15 minutes
+- [x] drafted 2026-12-08: Daily production review meetings that take 15 minutes
 - [ ] Building your own production reports without waiting for IT
 - [ ] Getting supervisors on board with a new system
 
@@ -60,3 +60,15 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [ ] Mapping your shop floor process before you buy software
 - [ ] Going live zone by zone: a safer way to start
 - [ ] What to expect in the first 90 days after go-live
+
+## More topics (added 2026-12-08)
+- [ ] Shift handover notes that do not get lost between shifts
+- [ ] Recording setup time at the machine: why it matters for planning
+- [ ] First piece approval: a simple routine for every new setup
+- [ ] Counting work in progress on the shop floor without a full stock-take
+- [ ] Customer returns: recording them and tracing them back to the stage
+- [ ] Preparing shop floor records for a customer audit
+- [ ] Keeping production records running through power cuts
+- [ ] From WhatsApp groups to structured shop floor updates
+- [ ] Machine maintenance logs: from notebook to digital
+- [ ] Measuring operator output fairly, without blame
