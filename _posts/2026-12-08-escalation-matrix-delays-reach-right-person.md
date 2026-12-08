@@ -3,9 +3,8 @@ title: "Escalation matrix: making sure delays reach the right person"
 description: "How to build a simple escalation matrix for a machine shop, so a machine stop, a missing tool or a late vendor lot reaches the right person in time to act."
 date: 2026-12-08
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-08
 email_thread: "1a24e43f244a70fd"
 last_reply_id: "1a24e43f244a70fd"
 ---
