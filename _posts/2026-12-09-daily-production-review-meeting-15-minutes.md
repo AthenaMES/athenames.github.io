@@ -3,9 +3,8 @@ title: "Daily production review meetings that take 15 minutes"
 description: "How to run a daily production review meeting in 15 minutes: a fixed agenda, the few numbers to bring, who attends, and how to leave with clear actions."
 date: 2026-12-09
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-09
 email_thread: "1a25369ddf7216fc"
 last_reply_id: "1a25369ddf7216fc"
 ---
