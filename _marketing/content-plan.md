@@ -47,7 +47,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-06: ERP vs MES: what each one should do in a factory
 - [x] drafted 2026-12-07: Escalation matrix: making sure delays reach the right person
 - [x] drafted 2026-12-08: Daily production review meetings that take 15 minutes
-- [ ] Building your own production reports without waiting for IT
+- [x] drafted 2026-12-09: Building your own production reports without waiting for IT
 - [ ] Getting supervisors on board with a new system
 
 ## Growing factories in developing economies
