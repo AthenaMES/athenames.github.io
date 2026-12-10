@@ -3,9 +3,8 @@ title: "Building your own production reports without waiting for IT"
 description: "How to build your own production reports without waiting for IT: start from one question, keep clean records, and make simple daily and weekly reports in Excel."
 date: 2026-12-10
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-10
 email_thread: "1a2589037b1ec6cc"
 last_reply_id: "1a2589037b1ec6cc"
 ---
