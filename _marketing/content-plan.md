@@ -51,7 +51,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-10: Getting supervisors on board with a new system
 
 ## Growing factories in developing economies
-- [ ] Digitising a factory with unreliable internet: local server or cloud
+- [x] drafted 2026-12-11: Local server or cloud for a factory with unreliable internet
 - [ ] Low-cost shop floor digitisation for growing manufacturers
 - [ ] What export customers usually ask for in traceability
 - [ ] How to choose shop floor software for a small factory: 10 questions

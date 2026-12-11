@@ -3,9 +3,8 @@ title: "Getting supervisors on board with a new system"
 description: "How to get shop floor supervisors on board with a new system: involve them early, answer what changes for them, start small and make their daily work easier."
 date: 2026-12-11
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-11
 email_thread: "1a25db626f6093e6"
 last_reply_id: "1a25db626f6093e6"
 ---
