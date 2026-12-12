@@ -3,9 +3,8 @@ title: "Local server or cloud for a factory with unreliable internet"
 description: "Local server or cloud for shop floor software when the internet drops often? A simple way to test your connection, compare both options and plan for outages."
 date: 2026-12-12
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-12
 email_thread: "1a262e511008ac8e"
 last_reply_id: "1a262e511008ac8e"
 ---

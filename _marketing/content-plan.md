@@ -52,7 +52,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 
 ## Growing factories in developing economies
 - [x] drafted 2026-12-11: Local server or cloud for a factory with unreliable internet
-- [ ] Low-cost shop floor digitisation for growing manufacturers
+- [x] drafted 2026-12-12: Low-cost shop floor digitisation for growing manufacturers
 - [ ] What export customers usually ask for in traceability
 - [ ] How to choose shop floor software for a small factory: 10 questions
 
