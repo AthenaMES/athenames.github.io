@@ -3,9 +3,8 @@ title: "Low-cost shop floor digitisation for growing manufacturers"
 description: "A practical guide to low-cost shop floor digitisation: start with the records you already keep, use shared computers, skip sensors, and grow one area at a time."
 date: 2026-12-13
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-13
 email_thread: "1a268069f05a9cf6"
 last_reply_id: "1a268069f05a9cf6"
 ---
