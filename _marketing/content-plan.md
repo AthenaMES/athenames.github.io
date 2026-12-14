@@ -54,7 +54,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-11: Local server or cloud for a factory with unreliable internet
 - [x] drafted 2026-12-12: Low-cost shop floor digitisation for growing manufacturers
 - [x] drafted 2026-12-13: What export customers usually ask for in traceability
-- [ ] How to choose shop floor software for a small factory: 10 questions
+- [x] drafted 2026-12-14: How to choose shop floor software: 10 questions to ask
 
 ## Implementation
 - [ ] Mapping your shop floor process before you buy software

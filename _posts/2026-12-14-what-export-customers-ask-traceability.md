@@ -3,9 +3,8 @@ title: "What export customers usually ask for in traceability"
 description: "What export customers usually ask for in traceability: material certificates, heat numbers, stage records and dispatch links, with a checklist to prepare."
 date: 2026-12-14
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-14
 email_thread: "1a26d2ceea2c633f"
 last_reply_id: "1a26d2ceea2c633f"
 ---
