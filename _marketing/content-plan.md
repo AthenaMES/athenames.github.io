@@ -57,7 +57,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-14: How to choose shop floor software: 10 questions to ask
 
 ## Implementation
-- [ ] Mapping your shop floor process before you buy software
+- [x] drafted 2026-12-15: Mapping your shop floor process before you buy software
 - [ ] Going live zone by zone: a safer way to start
 - [ ] What to expect in the first 90 days after go-live
 

@@ -3,9 +3,8 @@ title: "How to choose shop floor software: 10 questions to ask"
 description: "How to choose shop floor software for a small factory: 10 plain questions to ask any vendor about fit, training, hardware, data and support before you sign."
 date: 2026-12-15
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-15
 email_thread: "1a272506e0bf4ff6"
 last_reply_id: "1a272506e0bf4ff6"
 ---
