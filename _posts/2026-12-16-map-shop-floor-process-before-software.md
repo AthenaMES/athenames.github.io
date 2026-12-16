@@ -3,9 +3,8 @@ title: "Mapping your shop floor process before you buy software"
 description: "Mapping your shop floor process before you buy software: a simple walk-the-floor method to record every stage, record and exception, with a sample map."
 date: 2026-12-16
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-16
 email_thread: "1a27776be3dbe46e"
 last_reply_id: "1a27776be3dbe46e"
 ---
