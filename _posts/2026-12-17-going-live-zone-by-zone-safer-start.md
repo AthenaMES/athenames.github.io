@@ -3,9 +3,8 @@ title: "Going live zone by zone: a safer way to start"
 description: "Going live zone by zone with shop floor software: pick the first zone, run it with paper for a short time, check the records and expand one area at a time."
 date: 2026-12-17
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-17
 email_thread: "1a27c9d3b924eedc"
 last_reply_id: "1a27c9d3b924eedc"
 ---

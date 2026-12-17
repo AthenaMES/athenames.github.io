@@ -59,7 +59,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 ## Implementation
 - [x] drafted 2026-12-15: Mapping your shop floor process before you buy software
 - [x] drafted 2026-12-16: Going live zone by zone: a safer way to start
-- [ ] What to expect in the first 90 days after go-live
+- [x] drafted 2026-12-17: What to expect in the first 90 days after go-live
 
 ## More topics (added 2026-12-08)
 - [ ] Shift handover notes that do not get lost between shifts
