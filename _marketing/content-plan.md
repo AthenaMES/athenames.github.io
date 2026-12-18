@@ -62,7 +62,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-17: What to expect in the first 90 days after go-live
 
 ## More topics (added 2026-12-08)
-- [ ] Shift handover notes that do not get lost between shifts
+- [x] drafted 2026-12-18: Shift handover notes that do not get lost between shifts
 - [ ] Recording setup time at the machine: why it matters for planning
 - [ ] First piece approval: a simple routine for every new setup
 - [ ] Counting work in progress on the shop floor without a full stock-take
@@ -72,3 +72,15 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [ ] From WhatsApp groups to structured shop floor updates
 - [ ] Machine maintenance logs: from notebook to digital
 - [ ] Measuring operator output fairly, without blame
+
+## More topics (added 2026-12-18)
+- [ ] Gauge and instrument calibration records without a separate register
+- [ ] Recording scrap and rejection reasons that lead to action
+- [ ] Planning around machine breakdowns: using alternate machines well
+- [ ] Bar and raw material stock by job: knowing what is reserved
+- [ ] Night shift visibility: what the morning team should see at a glance
+- [ ] Drawing revisions on the shop floor: making sure the right one is used
+- [ ] Job work for customers: tracking their material separately
+- [ ] Simple shop floor KPIs for owners who are new to data
+- [ ] Packing and dispatch checks that stop wrong parts going out
+- [ ] Cycle time vs standard time: using the gap to improve planning

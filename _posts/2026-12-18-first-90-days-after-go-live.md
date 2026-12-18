@@ -3,9 +3,8 @@ title: "What to expect in the first 90 days after go-live"
 description: "What to expect in the first 90 days after go-live with shop floor software: the usual problems month by month, what to check each week and how to keep it going."
 date: 2026-12-18
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-18
 email_thread: "1a281c37260d7af5"
 last_reply_id: "1a281c37260d7af5"
 ---
