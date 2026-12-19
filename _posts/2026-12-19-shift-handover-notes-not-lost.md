@@ -3,9 +3,8 @@ title: "Shift handover notes that do not get lost between shifts"
 description: "Shift handover notes that survive the change of shift: what to record, a simple five-line format, and how to make sure the next supervisor actually reads them."
 date: 2026-12-19
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-19
 email_thread: "1a286ea49774166d"
 last_reply_id: "1a286ea49774166d"
 ---
