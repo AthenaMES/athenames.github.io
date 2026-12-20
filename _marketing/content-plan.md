@@ -64,7 +64,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 ## More topics (added 2026-12-08)
 - [x] drafted 2026-12-18: Shift handover notes that do not get lost between shifts
 - [x] drafted 2026-12-19: Recording setup time at the machine: why it matters for planning
-- [ ] First piece approval: a simple routine for every new setup
+- [x] drafted 2026-12-20: First piece approval: a simple routine for every new setup
 - [ ] Counting work in progress on the shop floor without a full stock-take
 - [ ] Customer returns: recording them and tracing them back to the stage
 - [ ] Preparing shop floor records for a customer audit

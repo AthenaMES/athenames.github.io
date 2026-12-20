@@ -3,9 +3,8 @@ title: "Recording setup time at the machine: why it matters for planning"
 description: "Recording setup time at the machine gives planners real numbers: what to record, when setup starts and ends, and how to use it in your weekly plan."
 date: 2026-12-20
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-20
 email_thread: "1a28c1079b14fd22"
 last_reply_id: "1a28c1079b14fd22"
 ---
