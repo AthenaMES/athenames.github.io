@@ -3,9 +3,8 @@ title: "First piece approval: a simple routine for every new setup"
 description: "First piece approval in a machine shop: a simple routine for every new setup, what to check, who signs, what to record and how to avoid production delays."
 date: 2026-12-21
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-21
 email_thread: "1a29136b3c87abcc"
 last_reply_id: "1a29136b3c87abcc"
 ---
