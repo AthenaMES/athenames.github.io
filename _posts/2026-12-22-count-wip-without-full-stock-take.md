@@ -3,9 +3,8 @@ title: "Counting work in progress without a full stock-take"
 description: "Counting work in progress on the shop floor without a full stock-take: record WIP by job and stage, spot-check one area a day and find gaps before month-end."
 date: 2026-12-22
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-22
 email_thread: "1a2965d9dc1edd30"
 last_reply_id: "1a2965d9dc1edd30"
 ---
