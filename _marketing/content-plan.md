@@ -67,7 +67,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-20: First piece approval: a simple routine for every new setup
 - [x] drafted 2026-12-21: Counting work in progress without a full stock-take
 - [x] drafted 2026-12-22: Customer returns: tracing them back to the stage
-- [ ] Preparing shop floor records for a customer audit
+- [x] drafted 2026-12-23: Preparing shop floor records for a customer audit
 - [ ] Keeping production records running through power cuts
 - [ ] From WhatsApp groups to structured shop floor updates
 - [ ] Machine maintenance logs: from notebook to digital

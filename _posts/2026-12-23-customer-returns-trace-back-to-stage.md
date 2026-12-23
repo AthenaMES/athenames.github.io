@@ -3,9 +3,8 @@ title: "Customer returns: tracing them back to the stage"
 description: "Customer returns in a machine shop: how to record each return, trace it back to the stage, machine and lot that caused it, and stop the same defect coming back."
 date: 2026-12-23
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-23
 email_thread: "1a29b8398318c6ee"
 last_reply_id: "1a29b8398318c6ee"
 ---
