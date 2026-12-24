@@ -3,9 +3,8 @@ title: "Preparing shop floor records for a customer audit"
 description: "Preparing shop floor records for a customer audit: what auditors usually ask to see, a two-week checklist, and how to run a mock trace before the audit day."
 date: 2026-12-24
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-24
 email_thread: "1a2a0a9b6cc47e88"
 last_reply_id: "1a2a0a9b6cc47e88"
 ---
