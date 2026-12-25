@@ -69,7 +69,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-22: Customer returns: tracing them back to the stage
 - [x] drafted 2026-12-23: Preparing shop floor records for a customer audit
 - [x] drafted 2026-12-24: Keeping production records running through power cuts
-- [ ] From WhatsApp groups to structured shop floor updates
+- [x] drafted 2026-12-25: From WhatsApp groups to structured shop floor updates
 - [ ] Machine maintenance logs: from notebook to digital
 - [ ] Measuring operator output fairly, without blame
 

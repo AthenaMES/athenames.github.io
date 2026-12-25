@@ -3,9 +3,8 @@ title: "Keeping production records running through power cuts"
 description: "Keeping production records running through power cuts: protect shop floor computers, set a paper fallback, and catch up entries correctly once power returns."
 date: 2026-12-25
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-25
 email_thread: "1a2a5d0561be3410"
 last_reply_id: "1a2a5d0561be3410"
 ---
