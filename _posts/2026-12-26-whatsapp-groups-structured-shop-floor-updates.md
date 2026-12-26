@@ -3,9 +3,8 @@ title: "From WhatsApp groups to structured shop floor updates"
 description: "Move shop floor updates out of WhatsApp groups: sort the messages, give each update a fixed home, and keep chat only for talk. A simple four-week plan inside."
 date: 2026-12-26
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-26
 email_thread: "1a2aaf8e40f09b17"
 last_reply_id: "1a2aaf8e40f09b17"
 ---
