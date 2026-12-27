@@ -3,9 +3,8 @@ title: "Machine maintenance logs: from notebook to digital"
 description: "Move machine maintenance logs from a notebook to a simple digital record: what to log, who logs it, and how to use the history to plan and prevent breakdowns."
 date: 2026-12-27
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-27
 email_thread: "1a2b01cfb993d86a"
 last_reply_id: "1a2b01cfb993d86a"
 ---
