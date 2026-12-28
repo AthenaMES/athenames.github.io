@@ -74,7 +74,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-27: Measuring operator output fairly, without blame
 
 ## More topics (added 2026-12-18)
-- [ ] Gauge and instrument calibration records without a separate register
+- [x] drafted 2026-12-28: Gauge calibration records without a separate register
 - [ ] Recording scrap and rejection reasons that lead to action
 - [ ] Planning around machine breakdowns: using alternate machines well
 - [ ] Bar and raw material stock by job: knowing what is reserved
@@ -84,3 +84,15 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [ ] Simple shop floor KPIs for owners who are new to data
 - [ ] Packing and dispatch checks that stop wrong parts going out
 - [ ] Cycle time vs standard time: using the gap to improve planning
+
+## More topics (added 2026-12-28)
+- [ ] Moving from paper gate passes to tracked material movement
+- [ ] Inward inspection of raw material: what to record before it reaches the machine
+- [ ] Planning a second shift: what records must be ready first
+- [ ] Batch and lot numbering that everyone on the floor understands
+- [ ] Handling urgent customer orders without breaking the plan
+- [ ] Training new operators with shop floor records, not just shadowing
+- [ ] Monthly production review for owners: five questions to ask
+- [ ] Recording deviations and concessions so they are not forgotten
+- [ ] Moving from a whiteboard to a shared production status view
+- [ ] Spare parts and consumables for machines: knowing what is used where

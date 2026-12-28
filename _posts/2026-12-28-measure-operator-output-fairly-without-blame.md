@@ -3,9 +3,8 @@ title: "Measuring operator output fairly, without blame"
 description: "Measure operator output fairly: compare pieces with what was possible, remove lost time outside the operator's control, and review results without blame."
 date: 2026-12-28
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-28
 email_thread: "1a2b543626603f71"
 last_reply_id: "1a2b543626603f71"
 ---
