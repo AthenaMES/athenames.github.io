@@ -75,7 +75,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 
 ## More topics (added 2026-12-18)
 - [x] drafted 2026-12-28: Gauge calibration records without a separate register
-- [ ] Recording scrap and rejection reasons that lead to action
+- [x] drafted 2026-12-29: Recording scrap and rejection reasons that lead to action
 - [ ] Planning around machine breakdowns: using alternate machines well
 - [ ] Bar and raw material stock by job: knowing what is reserved
 - [ ] Night shift visibility: what the morning team should see at a glance

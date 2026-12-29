@@ -3,9 +3,8 @@ title: "Gauge calibration records without a separate register"
 description: "Keep gauge and instrument calibration records simple: one master list, clear status labels, and the gauge ID on every inspection record, so audits are easy."
 date: 2026-12-29
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-29
 email_thread: "1a2ba6a670d4d784"
 last_reply_id: "1a2ba6a670d4d784"
 ---
