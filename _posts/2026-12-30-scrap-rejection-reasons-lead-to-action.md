@@ -3,9 +3,8 @@ title: "Recording scrap and rejection reasons that lead to action"
 description: "Record scrap and rejection reasons that lead to action: a short reason list, the stage where the defect started, a clear decision, and a weekly review habit."
 date: 2026-12-30
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-30
 email_thread: "1a2bf9042c4af974"
 last_reply_id: "1a2bf9042c4af974"
 ---
