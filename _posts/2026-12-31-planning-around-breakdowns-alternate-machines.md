@@ -3,9 +3,8 @@ title: "Planning around breakdowns: using alternate machines well"
 description: "When a machine breaks down, move jobs to alternate machines with a plan: know which machines can run which parts, check tools and programs, and record the move."
 date: 2026-12-31
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2026-12-31
 email_thread: "1a2c4b6dc3ec2fe7"
 last_reply_id: "1a2c4b6dc3ec2fe7"
 ---
