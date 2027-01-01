@@ -3,9 +3,8 @@ title: "Bar and raw material stock by job: knowing what is reserved"
 description: "Know what bar and raw material stock is free and what is reserved for each job: a simple reservation list, clear tags in the store, and a weekly check."
 date: 2027-01-01
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2027-01-01
 email_thread: "1a2c9dd01ce2b7b4"
 last_reply_id: "1a2c9dd01ce2b7b4"
 ---
