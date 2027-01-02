@@ -3,9 +3,8 @@ title: "Night shift visibility: what the morning team should see"
 description: "Give the morning team a clear view of the night shift: one page with output against plan, stops, rejections and open problems, built from records, not memory."
 date: 2027-01-02
 author: Athena team
-published: false
+published: true
 hold: false
-auto_publish_on: 2027-01-02
 email_thread: "1a2cf0327035fc40"
 last_reply_id: "1a2cf0327035fc40"
 ---

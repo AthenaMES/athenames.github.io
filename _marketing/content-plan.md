@@ -79,7 +79,7 @@ Jinal can add, remove or reorder topics here (or ask Claude to). When the list r
 - [x] drafted 2026-12-30: Planning around breakdowns: using alternate machines well
 - [x] drafted 2026-12-31: Bar and raw material stock by job: knowing what is reserved
 - [x] drafted 2027-01-01: Night shift visibility: what the morning team should see
-- [ ] Drawing revisions on the shop floor: making sure the right one is used
+- [x] drafted 2027-01-02: Drawing revisions: making sure the floor uses the right one
 - [ ] Job work for customers: tracking their material separately
 - [ ] Simple shop floor KPIs for owners who are new to data
 - [ ] Packing and dispatch checks that stop wrong parts going out
